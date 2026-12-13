@@ -1,0 +1,377 @@
+/* ===== Base ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fff5f8;
+    color: #57404b;
+    margin: 0;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    min-height: 70vh;
+}
+
+h1 {
+    margin-top: 0;
+    color: #a64d70;
+}
+
+.entete-page {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: .25rem 0 1.25rem;
+    padding: 1.25rem 1.5rem;
+    background: linear-gradient(135deg, #fff, #fff0f5);
+    border: 1px solid #f5dce6;
+    border-radius: 14px;
+    box-shadow: 0 3px 12px rgba(166, 77, 112, .08);
+}
+
+.entete-page-label {
+    display: block;
+    margin-bottom: .35rem;
+    color: #bd7895;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+}
+
+.entete-page h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.entete-page p {
+    margin: .4rem 0 0;
+    color: #a17d8d;
+}
+
+.entete-page-icon {
+    display: grid;
+    width: 3.5rem;
+    height: 3.5rem;
+    flex: 0 0 auto;
+    place-items: center;
+    border-radius: 50%;
+    background: #f9e5ed;
+    font-size: 1.7rem;
+}
+
+/* ===== Barre de navigation ===== */
+.barre {
+    background: #a64d70;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: .8rem 1.5rem;
+    box-shadow: 0 3px 10px rgba(166, 77, 112, .15);
+}
+
+.barre a {
+    color: #fff;
+    text-decoration: none;
+    transition: color .2s;
+}
+
+.barre a:hover {
+    color: #ffe0eb;
+}
+
+.logo {
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.barre nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.pied {
+    text-align: center;
+    color: #a88b98;
+    padding: 1rem;
+    font-size: .85rem;
+}
+
+/* ===== Boutons ===== */
+.btn {
+    display: inline-block;
+    background: #bd7895;
+    color: #fff;
+    border: 0;
+    padding: .5rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: .95rem;
+    transition: all .2s ease;
+}
+
+.btn:hover {
+    opacity: .9;
+    transform: translateY(-2px);
+    box-shadow: 0 3px 8px rgba(166, 77, 112, .2);
+}
+
+.btn-primaire {
+    background: #d47b9d;
+}
+
+.btn-sortie {
+    background: #c75b72;
+}
+
+.btn-reset {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    background: #fff;
+    color: #a64d70;
+    border: 1px solid #e8c6d4;
+}
+
+.btn-reset:hover {
+    background: #fff0f5;
+    color: #8f3f5e;
+    border-color: #bd7895;
+    opacity: 1;
+}
+
+.btn-reset:focus-visible {
+    outline: 3px solid rgba(189, 120, 149, .3);
+    outline-offset: 2px;
+}
+
+/* ===== Messages ===== */
+.message {
+    padding: .8rem 1rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.message.erreur {
+    background: #ffe8ec;
+    color: #b83250;
+    border: 1px solid #f5c4ce;
+}
+
+.message.succes {
+    background: #e8f7ef;
+    color: #26764e;
+    border: 1px solid #c6ead5;
+}
+
+small.erreur {
+    color: #c0395b;
+    display: block;
+    margin-top: -.3rem;
+    margin-bottom: .6rem;
+}
+
+/* ===== Cartes KPI ===== */
+.kpis {
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0;
+    flex-wrap: wrap;
+}
+
+.kpi {
+    flex: 1;
+    min-width: 200px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 3px 12px rgba(166, 77, 112, .09);
+    border: 1px solid #f5dce6;
+    display: flex;
+    flex-direction: column;
+}
+
+.kpi-label {
+    color: #a17d8d;
+    font-size: .9rem;
+}
+
+.kpi-valeur {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #a64d70;
+}
+
+.kpi-alerte .kpi-valeur {
+    color: #c0395b;
+}
+
+/* ===== Filtres et actions ===== */
+.filtres {
+    display: flex;
+    gap: .5rem;
+    margin: 1rem 0;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.filtres input,
+.filtres select {
+    padding: .45rem;
+    border: 1px solid #e8c6d4;
+    border-radius: 8px;
+    background: #fff;
+    color: #57404b;
+    outline: none;
+}
+
+.filtres input:focus,
+.filtres select:focus {
+    border-color: #bd7895;
+    box-shadow: 0 0 0 3px rgba(189, 120, 149, .12);
+}
+
+.actions {
+    display: flex;
+    gap: .5rem;
+    margin: 1rem 0;
+}
+
+/* ===== Tableau ===== */
+.catalogue {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 3px 12px rgba(166, 77, 112, .08);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.catalogue th,
+.catalogue td {
+    padding: .8rem;
+    border-bottom: 1px solid #f4e3e9;
+    text-align: left;
+}
+
+.catalogue th {
+    background: #f9e5ed;
+    color: #944764;
+}
+
+.catalogue tr:hover {
+    background: #fff8fa;
+}
+
+tr.alerte {
+    background: #ffe8ec;
+    color: #b83250;
+    font-weight: 600;
+}
+
+/* ALERTE VISUELLE */
+
+form.inline {
+    display: inline;
+}
+
+.actions-ligne {
+    white-space: nowrap;
+}
+
+.actions-ligne button {
+    cursor: pointer;
+    padding: .2rem .6rem;
+    border: 1px solid #e5c5d2;
+    border-radius: 6px;
+    background: #fff5f8;
+    color: #a64d70;
+    transition: all .2s;
+}
+
+.actions-ligne button:hover {
+    background: #f5dce6;
+}
+
+.actions-ligne button.danger {
+    background: #c75b72;
+    color: #fff;
+    border: 0;
+}
+
+.lien-modif {
+    margin: 0 .4rem;
+    color: #a64d70;
+}
+
+/* ===== Formulaires ===== */
+.formulaire {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    max-width: 520px;
+    box-shadow: 0 4px 15px rgba(166, 77, 112, .09);
+    border: 1px solid #f5dce6;
+}
+
+.formulaire label {
+    display: block;
+    margin: .6rem 0 .2rem;
+    font-weight: bold;
+    color: #8f526b;
+}
+
+.formulaire input,
+.formulaire select {
+    width: 100%;
+    padding: .6rem;
+    border: 1px solid #e8c6d4;
+    border-radius: 8px;
+    margin-bottom: .6rem;
+    background: #fffafd;
+    color: #57404b;
+    outline: none;
+}
+
+.formulaire input:focus,
+.formulaire select:focus {
+    border-color: #bd7895;
+    box-shadow: 0 0 0 3px rgba(189, 120, 149, .12);
+}
+
+/* ===== Page de connexion ===== */
+.carte-login {
+    max-width: 420px;
+    margin: 3rem auto;
+}
+
+.carte-login .formulaire {
+    max-width: 100%;
+}
+
+.aide {
+    color: #a88b98;
+    font-size: .85rem;
+}
+
+@media (max-width: 560px) {
+    .entete-page {
+        padding: 1rem;
+    }
+
+    .entete-page h1 {
+        font-size: 1.5rem;
+    }
+
+    .entete-page p {
+        font-size: .9rem;
+    }
+}
